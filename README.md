@@ -138,6 +138,11 @@ those that are deployed already are skipped. Copy `.env.example` to `.env`, fill
 `VERIFIER` names a verifier that is deployed already, such as Kohaku's on Sepolia, in place of deploying the one of
 this build.
 
+## Acknowledgements
+
+- **[ETHFALCON](https://github.com/ZKNoxHQ/ETHFALCON)**, of ZKNOX: the Falcon-512 verifier with a Keccak-based hash-to-point, and its reference signer.
+- **[account-abstraction](https://github.com/eth-infinitism/account-abstraction)**, of eth-infinitism: `SimpleAccount` and its factory, which these contracts follow.
+
 ## License
 
 MIT, as `SimpleAccount` and the ETHFALCON verifier.
