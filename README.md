@@ -77,10 +77,6 @@ a precompile would remove.
 
 ## Limits
 
-- The verifier is 1.35 million gas a signature, some 16 times a leanSPHINCS verification. The account is worth its
-  cost only if a Falcon precompile arrives.
-- Bundlers trace the validation of every operation. Tracing this one with geth's JavaScript tracer takes about 5
-  seconds, which is geth's default timeout for a trace (see the bundler tests).
 - The account has no ERC-1271 (`isValidSignature`), as `SimpleAccount` has none.
 - Signing Falcon safely is hard (it samples Gaussians in floating point). The signer here is a reference in Python,
   for tests.
