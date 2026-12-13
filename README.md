@@ -105,12 +105,9 @@ chain. The bundler is not in its `--unsafe` mode: it checks the validation rules
 It includes the operation that creates an account and the ones that follow, and refuses the signature of a key
 that is not, or is no longer, the account's.
 
-`run.sh` changes two lines of Voltaire v3.1.3 in the container before the tests:
-
-- it fails on every user operation of the EntryPoint v0.9 that creates its account (it compares the address of the
-  sender creator in mixed case with lowercase addresses);
-- it names no timeout for its trace of the validation, so geth stops it after 5 seconds, which a Falcon verification
-  sometimes takes. The trace is given 60 seconds.
+`run.sh` changes one line of Voltaire v3.1.3 in the container before the tests: it fails on every user operation of
+the EntryPoint v0.9 that creates its account (it compares the address of the sender creator in mixed case with
+lowercase addresses).
 
 ## Signing
 
